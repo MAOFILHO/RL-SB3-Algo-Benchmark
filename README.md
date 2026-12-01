@@ -113,7 +113,7 @@ A structured, end-to-end experimentation workflow built on Stable-Baselines3 tha
 
 **Note:** Stable-Baselines3 supports PyTorch >= 2.8 and requires Python 3.10+.
 
-<img width="1071" height="218" alt="Install dependencies" src="https://github.com/user-attachments/assets/9d58cc33-0cb0-4b00-b83d-9357676a9e2c" />
+<img width="900" alt="Python and library versions" src="screenshots/01_setup_python_env.png" />
 
 ### Install dependencies
 
@@ -128,7 +128,7 @@ pip install 'gymnasium[box2d]'
 pip install imageio imageio-ffmpeg
 ```
 
-<img width="1058" height="371" alt="Screenshot 2026-06-22 at 12 23 15 PM" src="https://github.com/user-attachments/assets/c9abe416-fd09-4872-8cc5-5912f08ba3fe" />
+<img width="900" alt="Install dependencies output" src="screenshots/02_setup_install.png" />
 
 
 ### Validate the installation
@@ -139,9 +139,9 @@ All 873 unit tests in Stable-Baselines3 can be run using the `pytest` runner:
 make pytest
 ```
 
-<img width="1076" height="709" alt="Pytest run starting" src="https://github.com/user-attachments/assets/27cef1ad-274d-42e5-b5ba-ab730b62eac7" />
+<img width="900" alt="Pytest run starting" src="screenshots/03_pytest_start.png" />
 
-<img width="1073" height="709" alt="Pytest results 873 passed 95% coverage" src="https://github.com/user-attachments/assets/dc3bb94e-1f12-489c-b649-9ff3903f6328" />
+<img width="900" alt="Pytest results 873 passed" src="screenshots/04_pytest_results.png" />
 
 Optional static type check with `mypy`:
 
@@ -149,7 +149,7 @@ Optional static type check with `mypy`:
 make type
 ```
 
-<img width="1025" height="159" alt="mypy type check" src="https://github.com/user-attachments/assets/e05ce041-81f7-444e-86f7-0f94fec7a117" />
+<img width="900" alt="mypy type check" src="screenshots/05_mypy.png" />
 
 Codestyle check with `ruff`:
 
@@ -157,7 +157,7 @@ Codestyle check with `ruff`:
 make lint
 ```
 
-<img width="1023" height="156" alt="ruff lint check" src="https://github.com/user-attachments/assets/937222d1-3654-44cb-a1e9-4c501db54a09" />
+<img width="900" alt="ruff lint check" src="screenshots/06_ruff.png" />
 
 ---
 
@@ -184,13 +184,13 @@ Trains a PPO agent for 100k timesteps, auto-checkpoints the best model, evaluate
 python step1_cartpole_ppo.py
 ```
 
-<img width="831" height="557" alt="PPO training output" src="https://github.com/user-attachments/assets/fc4047b2-6869-4dff-a986-cba1fda7b361" />
+<img width="900" alt="PPO training output" src="screenshots/07_step1_ppo_training.png" />
 
-<img width="712" height="544" alt="PPO evaluation result" src="https://github.com/user-attachments/assets/50f5a017-98ea-4108-9f93-69add1d761ca" />
+<img width="900" alt="PPO evaluation result" src="screenshots/08_step1_ppo_evaluation.png" />
 
-<img width="821" height="545" alt="PPO model saved" src="https://github.com/user-attachments/assets/431a0714-0763-4719-ba4f-660bf833b2e6" />
+<img width="900" alt="PPO model saved" src="screenshots/09_step1_ppo_model_saved.png" />
 
-<img width="996" height="496" alt="CartPole PPO reward curve" src="https://github.com/user-attachments/assets/8a6d1610-df13-4bdf-bacb-9d81a98f2ef8" />
+<img width="900" alt="CartPole PPO reward curve" src="screenshots/10_step1_cartpole_reward_curve.png" />
 
 **Result:** Mean reward **500 ± 0** (perfect) — the agent reaches and holds the maximum achievable score.
 
@@ -204,13 +204,13 @@ Launches TensorBoard to inspect live training curves — reward, value loss, and
 tensorboard --logdir logs/
 ```
 
-<img width="1025" height="401" alt="TensorBoard launch" src="https://github.com/user-attachments/assets/8a91d774-ee87-4827-b126-73ad4fee9db5" />
+<img width="900" alt="TensorBoard launch" src="screenshots/11_step2_tensorboard_launch.png" />
 
 Open `http://localhost:6006`:
 
-<img width="1534" height="966" alt="TensorBoard reward curve" src="https://github.com/user-attachments/assets/b36ff33f-90c5-42d3-88c5-600d45fea4c2" />
-<img width="1539" height="967" alt="TensorBoard entropy loss" src="https://github.com/user-attachments/assets/f53a1d15-3bb8-4132-879f-35ff505a3a95" />
-<img width="1538" height="927" alt="TensorBoard value loss" src="https://github.com/user-attachments/assets/79631e16-4484-46a0-ae69-fc264e2e317a" />
+<img width="900" alt="TensorBoard reward curve" src="screenshots/12_step2_tensorboard_reward.png" />
+<img width="900" alt="TensorBoard entropy loss" src="screenshots/13_step2_tensorboard_entropy_loss.png" />
+<img width="900" alt="TensorBoard value loss" src="screenshots/14_step2_tensorboard_value_loss.png" />
 
 ---
 
@@ -222,15 +222,15 @@ Demonstrates the full ML lifecycle: train an off-policy DQN agent, save it, dele
 python step3_lunarlander_dqn.py
 ```
 
-<img width="1042" height="714" alt="DQN training progress" src="https://github.com/user-attachments/assets/80ef5d8f-2ebd-4b56-911b-97db657e685a" />
+<img width="900" alt="DQN training progress" src="screenshots/15_step3_dqn_training.png" />
 
-<img width="791" height="553" alt="DQN reload from disk" src="https://github.com/user-attachments/assets/fddd13d3-f143-4238-ade9-6a4520c0c713" />
+<img width="900" alt="DQN reload from disk" src="screenshots/16_step3_dqn_reload.png" />
 
-<img width="1023" height="710" alt="DQN evaluation result" src="https://github.com/user-attachments/assets/413ee9c2-789f-4b1b-94cb-2994e3101e36" />
+<img width="900" alt="DQN evaluation result" src="screenshots/17_step3_dqn_evaluation.png" />
 
-<img width="1318" height="652" alt="LunarLander DQN reward curve" src="https://github.com/user-attachments/assets/f0b94122-1b8d-4b40-9067-4262227c6570" />
+<img width="900" alt="LunarLander DQN reward curve" src="screenshots/18_step3_lunarlander_reward_curve.png" />
 
-**Result:** Mean reward **> 200** — the documented "solved" threshold for LunarLander-v3.
+**Result:** Mean reward **184.2 ± 96.0** over 20 episodes on the latest run (seed 42, 200k timesteps), just under the documented "solved" threshold of 200 for LunarLander-v3.
 
 ---
 
@@ -242,9 +242,9 @@ The core benchmark. Trains both algorithms on the identical environment with the
 python step4_algorithm_comparison.py
 ```
 
-<img width="1034" height="383" alt="PPO vs A2C summary table" src="https://github.com/user-attachments/assets/796187e8-27b2-446c-9b21-2c445f04f293" />
+<img width="900" alt="PPO vs A2C summary table" src="screenshots/19_step4_ppo_vs_a2c_summary.png" />
 
-<img width="1317" height="467" alt="PPO vs A2C comparison chart" src="https://github.com/user-attachments/assets/7ba09330-50c3-4684-b929-cde03dec651f" />
+<img width="900" alt="PPO vs A2C comparison chart" src="screenshots/20_step4_ppo_vs_a2c_chart.png" />
 
 **Insight:** PPO converges more stably than A2C, due to its clipped surrogate objective limiting the magnitude of each policy update — a textbook illustration of why PPO became the default choice for many production RL systems.
 
@@ -258,11 +258,11 @@ Records the trained agents as GIFs for visual verification and sharing.
 python step5_record_gif.py
 ```
 
-<img width="1031" height="643" alt="GIF recording output" src="https://github.com/user-attachments/assets/b9777618-fc18-4045-aae3-72c6c7b9d256" />
+<img width="900" alt="GIF recording output" src="screenshots/21_step5_gif_recording.png" />
 
 | CartPole (PPO) | LunarLander (DQN) |
 |---|---|
-| <img width="400" alt="CartPole agent" src="https://github.com/user-attachments/assets/c86da681-16b7-4b27-ad3e-8e73555fbc64" /> | <img width="400" alt="LunarLander agent" src="https://github.com/user-attachments/assets/d24014ff-3336-4434-b467-1e28be4df74e" /> |
+| <img width="400" alt="CartPole agent" src="screenshots/22_step5_cartpole_agent.gif" /> | <img width="400" alt="LunarLander agent" src="screenshots/23_step5_lunarlander_agent.gif" /> |
 
 ---
 
@@ -278,6 +278,7 @@ stable-baselines3/
 ├── step5_record_gif.py             # Agent rollout GIFs
 │
 ├── results/                        # Generated: reward curves, GIFs (gitignored)
+├── screenshots/                    # README screenshots (terminal output, charts, TensorBoard, GIFs)
 ├── logs/                           # Generated: TensorBoard logs (gitignored)
 ├── models/                         # Generated: saved agents (gitignored)
 │
